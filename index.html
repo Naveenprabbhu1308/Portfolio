@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Naveenprabhu S | Web Developer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; }
+    .hero-bg { background: linear-gradient(135deg, #0f172a 0%, #1e2937 100%); }
+    .card-hover { transition: all 0.3s ease; }
+    .card-hover:hover { transform: translateY(-10px); box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1); }
+  </style>
+</head>
+<body class="bg-zinc-950 text-zinc-100">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full bg-zinc-900/90 backdrop-blur-md z-50 border-b border-zinc-800">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-emerald-400">Naveenprabhu.</h1>
+      <div class="hidden md:flex gap-8 text-sm">
+        <a href="#about" class="hover:text-emerald-400 transition">About</a>
+        <a href="#projects" class="hover:text-emerald-400 transition">Projects</a>
+        <a href="#skills" class="hover:text-emerald-400 transition">Skills</a>
+        <a href="#education" class="hover:text-emerald-400 transition">Education</a>
+        <a href="#contact" class="hover:text-emerald-400 transition">Contact</a>
+      </div>
+      <a href="Navenprabhu S Resume.pdf" download class="bg-emerald-500 hover:bg-emerald-600 px-5 py-2 rounded-full text-sm font-medium flex items-center gap-2 transition">
+        <i class="fas fa-download"></i> Download Resume
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-bg min-h-screen flex items-center pt-20">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div class="space-y-6">
+        <h2 class="text-5xl md:text-7xl font-bold leading-tight">Hi, I'm <span class="text-emerald-400">Naveenprabhu S</span></h2>
+        <p class="text-2xl text-zinc-400">3rd Year BE. Mechatronics Engineering Student</p>
+        <p class="text-xl text-zinc-300">Web Developer | Full-Stack Enthusiast</p>
+        
+        <div class="flex gap-4 pt-4">
+          <a href="https://www.linkedin.com/in/naveenprabhu-s-23b882321/" target="_blank" class="bg-zinc-800 hover:bg-zinc-700 px-6 py-3 rounded-xl flex items-center gap-2">
+            <i class="fab fa-linkedin"></i> LinkedIn
+          </a>
+          <a href="https://github.com/Naveenprabbhu1308" target="_blank" class="bg-zinc-800 hover:bg-zinc-700 px-6 py-3 rounded-xl flex items-center gap-2">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+        </div>
+
+        <div class="pt-8">
+          <a href="#projects" class="inline-flex items-center gap-3 bg-white text-zinc-900 px-8 py-4 rounded-2xl font-semibold hover:bg-emerald-400 hover:text-white transition">
+            View My Projects <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="flex justify-center">
+        <img src="Passport_Size.jpg" alt="Naveenprabhu S" class="w-80 h-80 object-cover rounded-3xl shadow-2xl border-8 border-zinc-800"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-24 bg-zinc-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">About Me</h2>
+      <div class="max-w-3xl mx-auto text-lg text-zinc-300 leading-relaxed">
+        Motivated Software Development Engineer in training with a strong interest in building robust and user-centric software solutions. 
+        Experienced in full-stack development using <span class="text-emerald-400 font-medium">React, Node.js, and MongoDB</span>. 
+        Passionate about problem-solving, clean code, and performance optimization. 
+        Currently pursuing B.E. Mechatronics Engineering at Bannari Amman Institute of Technology.
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-24">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-16">Featured Projects</h2>
+      
+      <div class="grid md:grid-cols-2 gap-10">
+        <!-- Exam Scheduler -->
+        <div class="bg-zinc-900 rounded-3xl overflow-hidden card-hover">
+          <div class="h-64 bg-gradient-to-br from-emerald-500 to-cyan-600 flex items-center justify-center">
+            <i class="fas fa-calendar-alt text-8xl text-white/80"></i>
+          </div>
+          <div class="p-8">
+            <h3 class="text-2xl font-semibold mb-3">Exam Scheduler App</h3>
+            <p class="text-zinc-400">A clean web application to help students manage examination schedules and track academic performance efficiently. Replaces messy paper timetables with a centralized digital solution.</p>
+            <div class="mt-6 flex gap-2">
+              <span class="bg-zinc-800 px-4 py-1 rounded-full text-xs">React</span>
+              <span class="bg-zinc-800 px-4 py-1 rounded-full text-xs">Node.js</span>
+              <span class="bg-zinc-800 px-4 py-1 rounded-full text-xs">MongoDB</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Student Tracker -->
+        <div class="bg-zinc-900 rounded-3xl overflow-hidden card-hover">
+          <div class="h-64 bg-gradient-to-br from-purple-500 to-pink-600 flex items-center justify-center">
+            <i class="fas fa-users text-8xl text-white/80"></i>
+          </div>
+          <div class="p-8">
+            <h3 class="text-2xl font-semibold mb-3">Smart Student Tracker (CRUD)</h3>
+            <p class="text-zinc-400">React-based full CRUD application to efficiently manage student records including name, age, department, contact details, and address.</p>
+            <div class="mt-6 flex gap-2">
+              <span class="bg-zinc-800 px-4 py-1 rounded-full text-xs">React</span>
+              <span class="bg-zinc-800 px-4 py-1 rounded-full text-xs">CRUD</span>
+              <span class="bg-zinc-800 px-4 py-1 rounded-full text-xs">Frontend</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-24 bg-zinc-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Skills</h2>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-6 text-center">
+        <div class="bg-zinc-800 p-6 rounded-2xl">C, C++, Java, Python, JavaScript</div>
+        <div class="bg-zinc-800 p-6 rounded-2xl">HTML5, CSS3, React.js, Node.js</div>
+        <div class="bg-zinc-800 p-6 rounded-2xl">Express.js, MongoDB, MySQL</div>
+        <div class="bg-zinc-800 p-6 rounded-2xl">Git, Bootstrap, Material UI, Figma</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="py-24">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Education</h2>
+      <div class="space-y-10 max-w-3xl mx-auto">
+        <div>
+          <h3 class="text-2xl font-semibold">B.E. Mechatronics Engineering</h3>
+          <p class="text-emerald-400">Bannari Amman Institute of Technology • 2023 - 2027</p>
+          <p class="text-zinc-400">CGPA: 6.83 (till 5th Semester)</p>
+        </div>
+        <div>
+          <h3 class="text-2xl font-semibold">HSC</h3>
+          <p class="text-emerald-400">AVP Trust National Matric Higher Secondary School • 2022 - 2023</p>
+          <p class="text-zinc-400">Percentage: 86.16%</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section class="py-24 bg-zinc-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Certifications</h2>
+      <ul class="max-w-2xl mx-auto space-y-4 text-lg">
+        <li class="flex items-center gap-4"><i class="fas fa-certificate text-emerald-400"></i> Accenture Software Engineering Job Simulation</li>
+        <li class="flex items-center gap-4"><i class="fas fa-certificate text-emerald-400"></i> Tata Cybersecurity Analyst Job Simulation</li>
+        <li class="flex items-center gap-4"><i class="fas fa-certificate text-emerald-400"></i> Cisco Introduction to Cybersecurity</li>
+        <li class="flex items-center gap-4"><i class="fas fa-certificate text-emerald-400"></i> Ideathon 2024</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-24">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-8">Let's Connect</h2>
+      <div class="text-2xl mb-8">
+        <a href="mailto:naveen11120c@gmail.com" class="hover:text-emerald-400 transition">naveen11120c@gmail.com</a>
+      </div>
+      <p class="text-xl text-zinc-400 mb-10">Phone: <a href="tel:9751448725" class="hover:text-emerald-400">97514 48725</a></p>
+      
+      <div class="flex justify-center gap-8 text-4xl">
+        <a href="https://www.linkedin.com/in/naveenprabhu-s-23b882321/" target="_blank" class="hover:text-emerald-400"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/Naveenprabbhu1308" target="_blank" class="hover:text-emerald-400"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-black py-8 text-center text-zinc-500 text-sm">
+    © 2026 Naveenprabhu S • Built with passion
+  </footer>
+
+</body>
+</html>
